@@ -1,0 +1,9 @@
+**/data/
+**/output/
+**/*.csv
+**/*.parquet
+**/*.xlsx
+**/*.cbm
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
