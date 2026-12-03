@@ -1,0 +1,28 @@
+{
+  "validation_method": "single stratified random 80/20 holdout",
+  "random_seed": 2026,
+  "n_train": 40000,
+  "n_validation": 8000,
+  "n_test": 30000,
+  "n_features_after_engineering": 472,
+  "positive_rate_train": 0.15,
+  "positive_rate_validation": 0.15,
+  "validation_log_loss": 0.2692371097508267,
+  "validation_roc_auc": 0.8864220588235293,
+  "validation_brier_score": 0.08042627999576499,
+  "best_iteration": 886,
+  "validation_confusion_at_0.5": [
+    [
+      6644,
+      156
+    ],
+    [
+      712,
+      488
+    ]
+  ],
+  "test_prediction_mean": 0.14634587850007155,
+  "test_prediction_min": 0.0011966213612640607,
+  "test_prediction_max": 0.9965759573998477,
+  "test_predictions_nonfinite": 0
+}
